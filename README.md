@@ -14,6 +14,10 @@ Data Science and AI graduate from the University of Petra, 3.9 out of 4, excelle
 | [Freight rate prediction](https://github.com/Qais-Qasem/freight-rate-prediction) | Predicts the price of a shipment | Average error of $115.9, against $219.3 for a naive guess |
 | [Vehicle insurance interest](https://github.com/Qais-Qasem/vehicle-insurance-interest) | Finds customers who may want vehicle insurance | How a mistake in the evaluation turned an F1 of 0.31 into 0.92 |
 | [Bank marketing dashboard](https://github.com/Qais-Qasem/bank-marketing-dashboard) | A six-page Power BI report about bank customers | Found a mislabelled column in the data |
+| [Deep learning notebooks](https://github.com/Qais-Qasem/deep-learning-notebooks) | Five exercises: numerical stability, gradient descent, a CNN, VGG16 and an RNN for news topics | The news classifier went from 21% to over 90% once I found why it failed |
+| [NLP coursework](https://github.com/Qais-Qasem/nlp-coursework) | A study adviser chatbot in English and Arabic, and a text cleaner | Tested on my own list of questions, before and after the fixes |
+| [Ball counter](https://github.com/Qais-Qasem/ball-counter) | Counts balls falling past a fixed camera with OpenCV | Accurate up to about 400 balls on synthetic videos |
+| [Smart Financial Advisor](https://github.com/Qais-Qasem/smart-financial-advisor) | A 2025 hackathon demo that finds transactions from a plain question | Runs on synthetic data |
 | [Yalla Wassel](https://github.com/Qais-Qasem/yalla-wassel-hackatho) | A delivery app from a 2026 hackathon | [Live](https://yalla-wassel-hackatho.vercel.app) |
 
 My [certificates](certificates) are here too, with what each one was useful for.
