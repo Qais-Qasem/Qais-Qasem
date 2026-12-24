@@ -10,6 +10,7 @@ Data Science and AI graduate from the University of Petra, 3.9 out of 4, excelle
 |---|---|---|
 | [Shakkil-Net](https://github.com/Qais-Qasem/shakkil-net) | A Transformer written from scratch that adds diacritics to Arabic text. It also runs in the browser. | 8.4% of the marks are wrong on text it has not seen |
 | [Superstore dashboard](https://github.com/Qais-Qasem/superstore-dashboard) | A four-page Power BI report on worldwide sales | Orders with more than 20% off lost the company 814.7K |
+| [Clinic DM agent](https://github.com/Qais-Qasem/clinic-dm-agent) | Answers patients on WhatsApp, Messenger and Instagram in Arabic and English, checks free slots and books. Shown on an invented clinic. | Arabic questions with the right document in the top five went from 5 to 8 out of 8 |
 | [Freight rate prediction](https://github.com/Qais-Qasem/freight-rate-prediction) | Predicts the price of a shipment | Average error of $115.9, against $219.3 for a naive guess |
 | [Vehicle insurance interest](https://github.com/Qais-Qasem/vehicle-insurance-interest) | Finds customers who may want vehicle insurance | How a mistake in the evaluation turned an F1 of 0.31 into 0.92 |
 | [Bank marketing dashboard](https://github.com/Qais-Qasem/bank-marketing-dashboard) | A six-page Power BI report about bank customers | Found a mislabelled column in the data |
